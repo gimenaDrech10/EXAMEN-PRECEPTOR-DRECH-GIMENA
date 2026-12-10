@@ -2,7 +2,7 @@
 
 **Enlace compartido del hilo de Perplexity:**
 https://www.perplexity.ai/session/8e2c4539-fab1-41bf-a30a-2a646a8575b7?preview=1
----
+
 
 ## Búsqueda 1
 - **Pregunta que hice:**  ¿Qué marco normativo obliga a acompañar las trayectorias y qué le corresponde hacer a la preceptoría?
